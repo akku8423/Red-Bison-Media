@@ -54,6 +54,12 @@
       scroll-behavior: smooth;
     }
 
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
     body {
       background-color: var(--white);
       color: var(--ink);
@@ -62,9 +68,25 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    main,
+    section,
+    footer,
+    .container,
+    .pillar-card,
+    .audience-box,
+    .compare-card-muted,
+    .compare-card-red,
+    .step-card,
+    .standard-box,
+    .faq-box {
+      min-width: 0;
+      max-width: 100%;
+    }
+
     h1, h2, h3, h4, .serif {
       font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
       font-weight: 700;
+      overflow-wrap: break-word;
     }
 
     a {
@@ -73,6 +95,7 @@
     }
 
     .container {
+      width: 100%;
       max-width: 1100px;
       margin: 0 auto;
       padding: 0 24px;
@@ -80,6 +103,7 @@
 
     /* Header */
     header {
+      width: 100%;
       padding: 18px 0;
       border-bottom: 1px solid var(--line-dark);
       background: var(--black);
@@ -97,7 +121,7 @@
     }
 
     .brand {
-      display: flex;
+      display: inline-flex;
       align-items: center;
       gap: 10px;
       font-size: 0.9rem;
@@ -113,6 +137,7 @@
       height: 10px;
       background: var(--red);
       display: inline-block;
+      flex-shrink: 0;
     }
 
     .nav-links {
@@ -125,6 +150,7 @@
       font-size: 0.85rem;
       color: var(--on-dark-muted);
       font-weight: 500;
+      white-space: nowrap;
     }
 
     .nav-links a:hover {
@@ -141,6 +167,7 @@
       padding: 11px 20px;
       border-radius: 4px;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .nav-cta:hover {
@@ -199,6 +226,7 @@
     }
 
     .section-light {
+      width: 100%;
       background: var(--white);
       color: var(--ink);
       padding: 110px 0;
@@ -206,6 +234,7 @@
     }
 
     .section-paper {
+      width: 100%;
       background: var(--paper);
       color: var(--ink);
       padding: 110px 0;
@@ -213,6 +242,7 @@
     }
 
     .section-dark {
+      width: 100%;
       background: var(--black);
       color: var(--on-dark);
       padding: 110px 0;
@@ -221,6 +251,7 @@
 
     /* 1. Hero */
     .hero {
+      width: 100%;
       background: var(--black);
       color: var(--on-dark);
       padding: 115px 0 110px;
@@ -560,6 +591,7 @@
 
     /* 9. Final CTA */
     .cta-final {
+      width: 100%;
       background: var(--black);
       color: var(--white);
       padding: 105px 0;
@@ -584,6 +616,7 @@
 
     /* Clean Structured Footer */
     footer {
+      width: 100%;
       background: var(--black);
       color: #a1a1aa;
       border-top: 1px solid var(--line-dark);
@@ -711,7 +744,7 @@
         <a href="#process">How We Work</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a href="https://wa.me/918604087211?text=Hi%20Red%20Bison%20Media%2C%20I%27d%20like%20to%20build%20a%20strong%20personal%20brand." target="_blank" rel="noopener" class="nav-cta">
+      <a href="https://wa.me/918604087211?text=Hi%20Red%20Bison%20Media%2C%20I%27d%20like%20to%20build%20a%20strong%20personal%20brand." target="_blank" rel="noopener noreferrer" class="nav-cta">
         WhatsApp Us
       </a>
     </div>
@@ -726,7 +759,7 @@
         We help doctors, dermatologists, dietitians, and fat-loss coaches build deep trust and category authority through thorough research, sharp scripting, and deliberate brand strategy.
       </p>
       <div class="hero-actions">
-        <a href="https://wa.me/918604087211?text=Hi%20Red%20Bison%20Media%2C%20I%27d%20like%20to%20discuss%20building%20my%20personal%20brand." target="_blank" rel="noopener" class="btn-red">
+        <a href="https://wa.me/918604087211?text=Hi%20Red%20Bison%20Media%2C%20I%27d%20like%20to%20discuss%20building%20my%20personal%20brand." target="_blank" rel="noopener noreferrer" class="btn-red">
           Start a Conversation on WhatsApp
         </a>
         <a href="#who-we-help" class="btn-light-outline">
@@ -1021,7 +1054,7 @@
       <p>
         Message us directly on WhatsApp to talk about your specialty and how research, scripting, and strategy can build your brand.
       </p>
-      <a href="https://wa.me/918604087211?text=Hi%20Red%20Bison%20Media%2C%20I%27d%20like%20to%20discuss%20building%20a%20strong%20personal%20brand." target="_blank" rel="noopener" class="btn-red">
+      <a href="https://wa.me/918604087211?text=Hi%20Red%20Bison%20Media%2C%20I%27d%20like%20to%20discuss%20building%20a%20strong%20personal%20brand." target="_blank" rel="noopener noreferrer" class="btn-red">
         Message on WhatsApp (+91 86040 87211)
       </a>
     </div>
@@ -1055,7 +1088,7 @@
           <div class="footer-heading">Connect</div>
           <div class="social-links">
             <!-- Replace YOUR_HANDLE with your actual Instagram username -->
-            <a href="https://www.instagram.com/redbisonmedia/" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a href="https://www.instagram.com/YOUR_HANDLE/" target="_blank" rel="noopener noreferrer" class="social-link">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
               </svg>
@@ -1063,7 +1096,7 @@
             </a>
 
             <!-- Replace YOUR_HANDLE with your actual LinkedIn profile/company slug -->
-            <a href="https://www.linkedin.com/in/akashgupta8423/" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a href="https://www.linkedin.com/in/YOUR_HANDLE/" target="_blank" rel="noopener noreferrer" class="social-link">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
               </svg>
@@ -1071,7 +1104,7 @@
             </a>
 
             <!-- Replace YOUR_HANDLE with your actual Facebook page slug -->
-            <a href="https://www.facebook.com/redbisonmedia" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a href="https://www.facebook.com/YOUR_HANDLE/" target="_blank" rel="noopener noreferrer" class="social-link">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02Z"/>
               </svg>
